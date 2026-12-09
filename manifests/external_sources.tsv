@@ -1,0 +1,2 @@
+filename	url	bytes	sha256	status	notes
+GSE130372_BALLanBlood_Alldata.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE130nnn/GSE130372/suppl/GSE130372_BALLanBlood_Alldata.txt.gz	38059882	1d6d2c3d4f9b18be3cb90e5c05becf69e49608bab391103648c7799e9f2d13f6	external_public_reference	Full source matrix; selected columns are bundled. No automatic download or scientific analysis is performed.

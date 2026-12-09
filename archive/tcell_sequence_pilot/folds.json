@@ -1,0 +1,71 @@
+[
+  {
+    "fold": 1,
+    "train_n": 58014,
+    "test_n": 14143,
+    "observed_test_n": 6896,
+    "random_test_n": 7247,
+    "held_out_chromosomes": [
+      "chr1",
+      "chr17",
+      "chr19",
+      "chr8"
+    ]
+  },
+  {
+    "fold": 2,
+    "train_n": 57973,
+    "test_n": 14184,
+    "observed_test_n": 6912,
+    "random_test_n": 7272,
+    "held_out_chromosomes": [
+      "chr10",
+      "chr14",
+      "chr18",
+      "chr2",
+      "chrY"
+    ]
+  },
+  {
+    "fold": 3,
+    "train_n": 57361,
+    "test_n": 14796,
+    "observed_test_n": 7300,
+    "random_test_n": 7496,
+    "held_out_chromosomes": [
+      "chr12",
+      "chr13",
+      "chr20",
+      "chr3",
+      "chrX"
+    ]
+  },
+  {
+    "fold": 4,
+    "train_n": 57609,
+    "test_n": 14548,
+    "observed_test_n": 7128,
+    "random_test_n": 7420,
+    "held_out_chromosomes": [
+      "chr11",
+      "chr15",
+      "chr22",
+      "chr6",
+      "chr7"
+    ]
+  },
+  {
+    "fold": 5,
+    "train_n": 57671,
+    "test_n": 14486,
+    "observed_test_n": 7064,
+    "random_test_n": 7422,
+    "held_out_chromosomes": [
+      "chr16",
+      "chr21",
+      "chr4",
+      "chr5",
+      "chr9"
+    ]
+  }
+]

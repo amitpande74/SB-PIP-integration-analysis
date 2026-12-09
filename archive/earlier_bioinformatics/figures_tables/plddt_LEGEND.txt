@@ -1,0 +1,31 @@
+Supplementary Figure SX. AlphaFold2 prediction confidence across the
+PIP-box alanine-scan panel.
+
+(A, heatmap) Mean per-residue pLDDT across PIP-box positions 40-47 for
+SB100X wild type and seven alanine-scan variants (Q40A, T41A, V43A,
+R44A, K45A, Y46A, K47A). For each variant, structures were predicted
+with AlphaFold2 (ColabFold v1.5; AlphaFold2-PTM model series, all five
+model architectures, single seed per model). Per-residue pLDDT values
+were extracted from the ranked confidence JSON files and averaged
+across the five model architectures (n = 5 predictions per variant).
+WT pLDDT values are from the original prediction reported in the
+manuscript Methods.
+
+(B, bars) Mean pLDDT across all PIP-box residues for each variant, with
+error bars representing the standard deviation across the five model
+architectures. The green band marks the AlphaFold2 "very high confidence"
+tier (pLDDT ≥ 90); the yellow band marks the "confident" tier (70-90);
+the orange dotted line marks the conventional reliability threshold (70).
+
+The PIP-box region (residues 40-47) shows uniformly high prediction
+confidence across the entire alanine-scan panel: mean pLDDT across the
+panel = 90.7, with all variants between 89.7 and
+91.5. All seven variants exhibit per-residue confidence well
+above the conventional 70 threshold for reliable prediction, indicating
+that the relative RMSD differences between variant predictions reported
+in Figures 6A, 6E, 6F and 7A reflect bona fide local conformational
+sampling at a high-confidence region of the protein rather than
+prediction artefact at a poorly resolved interface.
+
+I42A was not included in the alanine-scan dataset and is therefore
+omitted from this analysis (consistent with the manuscript Methods).

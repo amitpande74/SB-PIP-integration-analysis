@@ -1,0 +1,31 @@
+Supplementary Figure SX. Canonical-position alanine substitutions destabilise
+the SB-PIP : PCNA interface substantially more than non-canonical
+(spacer-position) substitutions.
+
+FoldX-computed binding free-energy change (ΔΔG_binding, kcal/mol) at the
+SB-PIP : PCNA interface for the eight alanine-scan variants of the PIP-like
+motif of SB100X. ΔΔG values were obtained from FoldX 5.1 AnalyseComplex
+on the repaired complex model threaded onto PDB 1VYJ (a single mutation
+per construct).
+
+Canonical PIP-box positions (Q40, V43, Y46 — corresponding to consensus
+positions 1, 4 and 7 of the PIP-box motif) are shown in blue; non-canonical
+"x" (spacer) positions (T41, I42, R44, K45, K47) are shown in grey.
+Dashed lines mark the group means: +2.23 kcal/mol for the
+canonical group and +0.82 kcal/mol for the non-canonical group
+(a ~2.7-fold difference). The green band marks the conventional
+tolerated stability range (|ΔΔG| ≤ 1.5 kcal/mol); the dashed red line
+(off-scale at top) indicates the conventional misfolding threshold
+(ΔΔG = 5 kcal/mol).
+
+This figure visually substantiates the interpretation of Figure 6D
+provided in the Results: the elevated microsatellite-associated integration
+observed for Q40A, V43A and Y46A reflects substantial loss of PCNA binding
+and thus loss of effective tethering to stalled replication forks, whereas
+the wild-type-like microsatellite-integration phenotype of the non-canonical
+x-position variants (T41A, R44A, K45A, K47A) reflects substantially milder
+perturbation of PCNA binding. K47A, with one of the lowest ΔΔG_binding
+values of the panel (+0.73 kcal/mol), is mechanistically distinct from
+the canonical-position variants and redirects integration toward genomic
+safe harbours through altered structural recognition of non-B DNA
+(Figure 6G-H).

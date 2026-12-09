@@ -1,0 +1,6 @@
+variant	issue	overlap_table_value	composition_table_value	interpretation
+Q40A	Sum of class counts differs from reported unique microsatellite-associated count	163	166	Could be multi-class site overlaps or counting error; feature classes can be exclusive while site windows hit several classes
+R44A	Microsatellite count differs across source tables	26	27	Requires site-level reconciliation; do not silently select or average counts
+K45A	Microsatellite count differs across source tables	12	13	Requires site-level reconciliation; do not silently select or average counts
+Y46A	Microsatellite count differs across source tables	186	187	Requires site-level reconciliation; do not silently select or average counts
+K47A	Microsatellite count differs across source tables	48	49	Requires site-level reconciliation; do not silently select or average counts

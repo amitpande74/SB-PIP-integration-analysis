@@ -1,0 +1,39 @@
+Supplementary Figure SX. Microsatellite class composition of SB-PIP
+microsatellite-overlapping integrations.
+
+Stacked bar plot showing, for each variant (SB100X wild type and seven
+PIP-box alanine-scan mutants), the proportion of microsatellite-
+overlapping integration sites attributable to four mutually exclusive
+microsatellite classes defined by repeat-motif composition:
+(i) TA / AT pure-dinucleotide repeats — the reviewer's specific concern;
+(ii) AT-rich other (AT-content >= 75% but not pure TA);
+(iii) GC-rich (GC-content >= 75%);
+(iv) Mixed (everything else, including the abundant AC, TG, GT and CA
+dinucleotide repeats).
+
+Integration sites and microsatellite annotations were intersected with
+a ±50 bp window centred on each integration mid-point
+(consistent with the 143 bp analysis window used elsewhere in the
+manuscript). A total of 41,537 microsatellite annotations were used.
+
+Genome-wide baseline (microsatellite catalogue, n = 41,537):
+TA_pure = 16.7%,
+AT_rich_other = 1.6%,
+GC_rich = 0.0%,
+Mixed = 81.7%.
+
+The dotted red horizontal line marks the genome-wide TA_pure baseline.
+Across all variants, the proportion of MS-overlapping integrations
+attributable to TA / AT pure-dinucleotide repeats is small
+(3.7-14.8% across variants), broadly consistent with the
+genome-wide TA_pure baseline (16.7%).
+The dominant contribution comes from mixed-composition dinucleotide
+repeats (AC, TG, GT, CA motifs), which do NOT contain the TA dinucleotide
+in their core repeat unit and therefore cannot be explained by TA-density
+bias alone.
+
+These data argue that the microsatellite enrichment reported in Figure 1C
+is NOT preferentially driven by pure TA-repeat regions: SB integrates
+into microsatellites of all major composition classes in proportions
+broadly consistent with their genome-wide abundance, not skewed toward
+TA-pure repeats.

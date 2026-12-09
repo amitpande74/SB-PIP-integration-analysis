@@ -1,0 +1,8 @@
+label	analysis_status	n
+0	included	36857
+0	repeated_sequence_same_class	8
+0	same_sequence_in_both_classes	15
+1	ambiguous_bases	3
+1	included	35300
+1	repeated_sequence_same_class	1529
+1	same_sequence_in_both_classes	48

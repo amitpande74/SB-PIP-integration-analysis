@@ -1,0 +1,9 @@
+variant	n_models_per_residue	n_residues	region_mean_from_tsv	region_mean_from_svg	sd_encoded_in_svg	max_possible_sd_model_region_means	bound_rounding_slack	exceeds_model_mean_sd_bound	pooled_residue_model_sd	displayed_minus_pooled_sd	display_matches_pooled_sd_within_0_01	status
+SB100X_WT	1	8	90.125	90.12500000000003	1.8077215295326425				1.807721533549109	-4.0164664927289095e-09	True	Inter-model SD not estimable from one model
+Q40A	5	8	91.38624999999999	91.38599997223074	1.6423853822443149	1.07625	0.0050001	True	1.6420557589146054	0.00032962332970942754	True	Displayed error exceeds upper bound on modelwise regional SD
+T41A	5	8	91.0575	91.0562499652884	1.9073873955180367	1.3175	0.0050001	True	1.9068523533393715	0.0005350421786651793	True	Displayed error exceeds upper bound on modelwise regional SD
+V43A	5	8	90.01625000000001	90.01725000694235	1.5687116436644362	0.9075	0.0050001	True	1.5680703272755492	0.0006413163888869811	True	Displayed error exceeds upper bound on modelwise regional SD
+R44A	5	8	91.47125	91.47174995140377	1.5587814140123852	0.9325	0.0050001	True	1.5602221858539171	-0.001440771841531907	True	Displayed error exceeds upper bound on modelwise regional SD
+K45A	5	8	89.74125000000001	89.741750020827	1.9018760934159014	1.0437500000000002	0.0050001	True	1.903461337695769	-0.0015852442798676147	True	Displayed error exceeds upper bound on modelwise regional SD
+Y46A	5	8	91.06125	91.06174995140377	1.8872105051234347	1.1675	0.0050001	True	1.8866578610377083	0.000552644085726417	True	Displayed error exceeds upper bound on modelwise regional SD
+K47A	5	8	91.08500000000001	91.08549998611538	1.8344607203354524	1.2087500000000002	0.0050001	True	1.834448145901106	1.2574434346435126e-05	True	Displayed error exceeds upper bound on modelwise regional SD

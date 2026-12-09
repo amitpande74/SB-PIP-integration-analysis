@@ -1,0 +1,6 @@
+{
+  "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1419nnn/GSM1419001/suppl/GSM1419001_sites.SB.tab.txt.gz",
+  "bytes": 68266,
+  "sha256": "190e21c9b6dbf907683fea77a72317e7aef4f918420972a9b1504d2833dc435c",
+  "coordinate_system": "hg18, zero-based position per GEO sample metadata, 4 columns chr position read_count method"
+}

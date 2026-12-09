@@ -1,0 +1,3 @@
+group	n_variants	variants	mean_binding_ddg_kcal_mol
+Q40A, V43A, Y46A	3	Q40A, V43A, Y46A	2.2333333333333334
+Remaining five alanine substitutions	5	T41A, I42A, R44A, K45A, K47A	0.8160000000000001

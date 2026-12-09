@@ -1,0 +1,9 @@
+variant	position	category	ddg_kcal	motif_position	display_group	status
+Q40A	40	Canonical PIP-box	2.1	1	Q40/V43/Y46	Supplied model-derived binding-energy summary; raw FoldX outputs absent
+T41A	41	Non-canonical x	1.91	2	Other tested residues	Supplied model-derived binding-energy summary; raw FoldX outputs absent
+I42A	42	Non-canonical x	0.24	3	Other tested residues	Supplied model-derived binding-energy summary; raw FoldX outputs absent
+V43A	43	Canonical PIP-box	1.89	4	Q40/V43/Y46	Supplied model-derived binding-energy summary; raw FoldX outputs absent
+R44A	44	Non-canonical x	0.88	5	Other tested residues	Supplied model-derived binding-energy summary; raw FoldX outputs absent
+K45A	45	Non-canonical x	0.32	6	Other tested residues	Supplied model-derived binding-energy summary; raw FoldX outputs absent
+Y46A	46	Canonical PIP-box	2.71	7	Q40/V43/Y46	Supplied model-derived binding-energy summary; raw FoldX outputs absent
+K47A	47	Non-canonical x	0.73	8	Other tested residues	Supplied model-derived binding-energy summary; raw FoldX outputs absent

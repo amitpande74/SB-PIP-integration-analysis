@@ -1,0 +1,52 @@
+Supplementary Figure SX. Structural shift and interface destabilisation
+are decoupled across the PIP-box alanine-scan panel.
+
+Scatter plot of perfect-palindrome HADDOCK docking RMSD (versus SB100X;
+same x-axis as the structure-recognition-capacity correlation shown in
+main Figure 6G) against FoldX-computed binding free-energy change at
+the SB-PIP : PCNA interface (ΔΔG_binding; FoldX 5.1 AnalyseComplex on
+the repaired complex model threaded onto PDB 1VYJ). Seven alanine
+substitutions are plotted (Q40A, T41A, V43A, R44A, K45A, Y46A, K47A);
+I42A was not analysed in the HADDOCK docking run.
+
+Canonical PIP-box positions (Q40, V43, Y46) are shown as blue diamonds;
+non-canonical "x" positions as grey circles. The K47A variant
+(SB-Innocent) is highlighted with a red ring. Horizontal error bars
+represent the reported HADDOCK RMSD standard deviation. The green band
+marks the conventional tolerated stability range (|ΔΔG| ≤ 1.5 kcal/mol);
+the dashed red line marks the conventional misfolding threshold
+(ΔΔG = 5 kcal/mol).
+
+No statistically significant correlation is observed between
+palindrome-docking RMSD and FoldX ΔΔG_binding
+(Pearson r = -0.45, p = 0.32;
+Spearman ρ = -0.25, p = 0.59; n = 7).
+The trend, if anything, runs opposite to what generalised destabilisation
+would predict: variants with the largest palindrome-RMSD shifts
+(V43A, R44A, K45A; 7.0–8.5 Å) carry low ΔΔG_binding values
+(0.32–1.89 kcal/mol), while several variants with the smallest RMSD
+shifts (Q40A, Y46A) sit at the higher end of the observed ΔΔG range
+(2.10 and 2.71 kcal/mol, respectively).
+
+All seven variants exhibit ΔΔG_binding well below the conventional
+misfolding threshold; the largest interface destabilisation is Y46A
+at +2.71 kcal/mol, still within the tolerated range for retained
+tertiary fold. In parallel, whole-protein RMSD across the panel
+(ChimeraX matchmaker; separate analysis) ranges from
+0.50–0.72 Å —
+values consistent with the AlphaFold prediction uncertainty itself and
+far below any generally accepted misfolding threshold.
+
+K47A, the variant on which the SB-Innocent designation is centred,
+combines the lowest palindrome RMSD with one of the lowest ΔΔG_binding
+values of the panel (+0.73 kcal/mol).
+
+Together, these data argue that the previously reported global-RMSD vs
+structure-recognition-capacity correlation (main Figure 6G) does not
+arise from generalised protein destabilisation: the variants driving
+the RMSD signal are not the variants with the largest interface
+destabilisation, and the whole-protein structure is preserved across
+the panel. The data support the interpretation that PIP-box alanine
+substitutions induce local structural rearrangement of the PIP
+mini-domain — modulating non-B DNA recognition — without compromising
+overall tertiary fold or abolishing PCNA-interface binding energetics.

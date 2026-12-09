@@ -1,0 +1,42 @@
+[
+  {
+    "file": "hg19_chr22_MR.tsv",
+    "rows": 25902,
+    "declared_length_mismatch": 0,
+    "sequence_length_mismatch": 0,
+    "subset_counts": {
+      "1": 6055,
+      "0": 19847
+    }
+  },
+  {
+    "file": "hg38_chr22_MR.tsv",
+    "rows": 27728,
+    "declared_length_mismatch": 0,
+    "sequence_length_mismatch": 0,
+    "subset_counts": {
+      "1": 6347,
+      "0": 21381
+    }
+  },
+  {
+    "file": "hg38_chr22_Z.tsv",
+    "rows": 7224,
+    "declared_length_mismatch": 0,
+    "sequence_length_mismatch": 0,
+    "subset_counts": {
+      "0": 3616,
+      "1": 3608
+    }
+  },
+  {
+    "file": "hg19_chr22_Z.tsv",
+    "rows": 6964,
+    "declared_length_mismatch": 0,
+    "sequence_length_mismatch": 0,
+    "subset_counts": {
+      "1": 3487,
+      "0": 3477
+    }
+  }
+]

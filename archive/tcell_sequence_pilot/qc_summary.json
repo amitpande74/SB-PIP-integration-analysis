@@ -1,0 +1,97 @@
+{
+  "observed": {
+    "file": "SB100.TA_143bp(1).fa",
+    "sha256": "ef757b77ad2be885ea042188f78069a672b9c5d8474113625343b79a328f58a6",
+    "records": 36880,
+    "lengths": {
+      "143": 36880
+    },
+    "invalid_records": [
+      [
+        "::chr7:237756-237899",
+        "N"
+      ],
+      [
+        "::chr7:240227-240370",
+        "N"
+      ],
+      [
+        "::chr8:45500825-45500968",
+        "N"
+      ]
+    ],
+    "central_TA_missing": [],
+    "central_TA_missing_count": 0,
+    "chromosomes": {
+      "chr1": 3374,
+      "chr10": 1731,
+      "chr11": 1663,
+      "chr12": 1808,
+      "chr13": 999,
+      "chr14": 1186,
+      "chr15": 1183,
+      "chr16": 961,
+      "chr17": 1206,
+      "chr18": 1044,
+      "chr19": 928,
+      "chr2": 3081,
+      "chr20": 759,
+      "chr21": 594,
+      "chr22": 500,
+      "chr3": 2562,
+      "chr4": 2157,
+      "chr5": 2187,
+      "chr6": 2190,
+      "chr7": 1893,
+      "chr8": 1746,
+      "chr9": 1528,
+      "chrX": 1369,
+      "chrY": 231
+    },
+    "duplicate_coordinates": 0,
+    "duplicate_sequences_up_to_reverse_complement": 1562
+  },
+  "random": {
+    "file": "Random_SB100.TA_143bp.upper.fa",
+    "sha256": "10a49cf64541b47b9c9c1a3c06dea4a488de1c7deb7fd1c6c27343d268d62fb0",
+    "records": 36880,
+    "lengths": {
+      "143": 36880
+    },
+    "invalid_records": [],
+    "central_TA_missing": [],
+    "central_TA_missing_count": 0,
+    "chromosomes": {
+      "chr1": 3374,
+      "chr10": 1731,
+      "chr11": 1663,
+      "chr12": 1808,
+      "chr13": 999,
+      "chr14": 1186,
+      "chr15": 1183,
+      "chr16": 961,
+      "chr17": 1206,
+      "chr18": 1044,
+      "chr19": 928,
+      "chr2": 3081,
+      "chr20": 759,
+      "chr21": 594,
+      "chr22": 500,
+      "chr3": 2562,
+      "chr4": 2157,
+      "chr5": 2187,
+      "chr6": 2190,
+      "chr7": 1893,
+      "chr8": 1746,
+      "chr9": 1528,
+      "chrX": 1369,
+      "chrY": 231
+    },
+    "duplicate_coordinates": 0,
+    "duplicate_sequences_up_to_reverse_complement": 8
+  },
+  "cross_class_exact_coordinate_matches": 8,
+  "cross_class_sequence_matches_up_to_rc": 15,
+  "chromosome_counts_match": true,
+  "observed_fasta_coordinates_equal_uploaded_bed": true
+}

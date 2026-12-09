@@ -1,0 +1,9 @@
+display_variant	mean_across_residues_40_47	min_residue_mean	max_residue_mean	max_reported_per_residue_sd	records_per_residue	uncertainty_display
+WT	90.125	88	93	0	1	No inter-model regional SD shown; raw paired per-model residue values absent
+Q40A	91.38625	88.82	93.11	1.23	5	No inter-model regional SD shown; raw paired per-model residue values absent
+T41A	91.0575	88.34	93.26	1.61	5	No inter-model regional SD shown; raw paired per-model residue values absent
+V43A	90.01625	87.65	92.25	1.13	5	No inter-model regional SD shown; raw paired per-model residue values absent
+R44A	91.47125	89.02	93.54	1.14	5	No inter-model regional SD shown; raw paired per-model residue values absent
+K45A	89.74125	86.61	92.44	1.25	5	No inter-model regional SD shown; raw paired per-model residue values absent
+Y46A	91.06125	88.56	93.35	1.67	5	No inter-model regional SD shown; raw paired per-model residue values absent
+K47A	91.085	88.46	93.18	1.48	5	No inter-model regional SD shown; raw paired per-model residue values absent

@@ -1,0 +1,15 @@
+source	omitted_variant	n_variants	pearson_r	spearman_rho	purpose
+overlap_table	Q40A	6	0.828497762707	0.885714285714	Sensitivity only; no confirmatory testing
+overlap_table	T41A	6	0.979382043988	0.885714285714	Sensitivity only; no confirmatory testing
+overlap_table	V43A	6	0.853233947684	0.942857142857	Sensitivity only; no confirmatory testing
+overlap_table	R44A	6	0.827011085965	0.828571428571	Sensitivity only; no confirmatory testing
+overlap_table	K45A	6	0.826652028682	0.771428571429	Sensitivity only; no confirmatory testing
+overlap_table	Y46A	6	0.750248767907	0.771428571429	Sensitivity only; no confirmatory testing
+overlap_table	K47A	6	0.824372735549	0.828571428571	Sensitivity only; no confirmatory testing
+composition_table	Q40A	6	0.826143771316	0.885714285714	Sensitivity only; no confirmatory testing
+composition_table	T41A	6	0.979599155965	0.885714285714	Sensitivity only; no confirmatory testing
+composition_table	V43A	6	0.850477024203	0.942857142857	Sensitivity only; no confirmatory testing
+composition_table	R44A	6	0.824760464346	0.828571428571	Sensitivity only; no confirmatory testing
+composition_table	K45A	6	0.825633400835	0.771428571429	Sensitivity only; no confirmatory testing
+composition_table	Y46A	6	0.745964093863	0.771428571429	Sensitivity only; no confirmatory testing
+composition_table	K47A	6	0.821868411198	0.828571428571	Sensitivity only; no confirmatory testing

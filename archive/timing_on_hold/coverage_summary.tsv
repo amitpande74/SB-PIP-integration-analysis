@@ -1,0 +1,5 @@
+scope	class	input_sites	covered_sites	excluded_sites	covered_fraction	common_timing_bins
+autosomes	observed	35280	32904	2376	0.9326530612244898	52979
+autosomes	random	35280	34095	1185	0.9664115646258503	52979
+sex_inclusive	observed	36880	34279	2601	0.9294739696312364	55940
+sex_inclusive	random	36880	35410	1470	0.9601409978308026	55940

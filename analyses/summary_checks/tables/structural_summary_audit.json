@@ -1,0 +1,144 @@
+{
+  "scope": "Recovery and arithmetic validation of supplied summary tables and original graphics; no structural-model rerun.",
+  "inputs": [
+    {
+      "path": "source_figures/foldx_ddg_vs_palindrome_rmsd_v2.svg",
+      "sha256": "f7b5d77335673d9612d4c493648f733e53a09a42a9aca81fd6c201f45b56fe77"
+    },
+    {
+      "path": "source_figures/plddt_pipbox_summary.svg",
+      "sha256": "557ab287378e38a2304d88ef90032d8ad0cb1c1d67026692ee5de230a8aaa444"
+    },
+    {
+      "path": "source_tables/canonical_vs_noncanonical_ddg_data.tsv",
+      "sha256": "c83a2461ccd022c7f6981c43f769946481c97ec798bfc843007a79ffcf82b592"
+    },
+    {
+      "path": "source_tables/plddt_per_variant_table.tsv",
+      "sha256": "7eac58f2530ea7ec3bedfb8657484d2934af96cd1e21b9c62a9564ec2c0df7bf"
+    }
+  ],
+  "rmsd_plot": {
+    "n_variants": 7,
+    "pearson_r": -0.445773282843354,
+    "pearson_p": 0.3161243564367098,
+    "spearman_rho": -0.2522624895547565,
+    "spearman_p": 0.585241090716058,
+    "x_axis_calibration": {
+      "slope": 0.03294892915980232,
+      "intercept": -2.278995057660623,
+      "ticks": [
+        {
+          "label": "0",
+          "svg_coordinate": 69.1675
+        },
+        {
+          "label": "2",
+          "svg_coordinate": 129.8675
+        },
+        {
+          "label": "4",
+          "svg_coordinate": 190.5675
+        },
+        {
+          "label": "6",
+          "svg_coordinate": 251.2675
+        },
+        {
+          "label": "8",
+          "svg_coordinate": 311.9675
+        }
+      ]
+    },
+    "y_axis_calibration": {
+      "slope": -0.01857125167608731,
+      "intercept": 6.025903022125042,
+      "ticks": [
+        {
+          "label": "0",
+          "svg_coordinate": 324.474792
+        },
+        {
+          "label": "1",
+          "svg_coordinate": 270.628125
+        },
+        {
+          "label": "2",
+          "svg_coordinate": 216.781458
+        },
+        {
+          "label": "3",
+          "svg_coordinate": 162.934792
+        },
+        {
+          "label": "4",
+          "svg_coordinate": 109.088125
+        },
+        {
+          "label": "5",
+          "svg_coordinate": 55.241458
+        }
+      ]
+    },
+    "interpretation_limit": "Reproduces plotted association only; does not establish a common RMSD reference, independence, or folding stability."
+  },
+  "plddt": {
+    "mean_across_eight_genotype_region_means": 90.74296874999999,
+    "mean_across_seven_mutant_region_means": 90.83124999999998,
+    "mutant_region_mean_min": 89.74125,
+    "mutant_region_mean_max": 91.47125,
+    "mutant_residue_mean_min": 86.61,
+    "mutant_residue_mean_max": 93.54,
+    "mutant_residue_sd_max": 1.67,
+    "y_axis_calibration": {
+      "slope": -0.13884646358057262,
+      "intercept": 103.60142775818503,
+      "ticks": [
+        {
+          "label": "60",
+          "svg_coordinate": 314.026203
+        },
+        {
+          "label": "65",
+          "svg_coordinate": 278.015203
+        },
+        {
+          "label": "70",
+          "svg_coordinate": 242.004203
+        },
+        {
+          "label": "75",
+          "svg_coordinate": 205.993203
+        },
+        {
+          "label": "80",
+          "svg_coordinate": 169.982203
+        },
+        {
+          "label": "85",
+          "svg_coordinate": 133.971203
+        },
+        {
+          "label": "90",
+          "svg_coordinate": 97.960203
+        },
+        {
+          "label": "95",
+          "svg_coordinate": 61.949203
+        },
+        {
+          "label": "100",
+          "svg_coordinate": 25.938203
+        }
+      ]
+    },
+    "bound_definition": "SD across models of the arithmetic mean across residues cannot exceed the mean of residue-specific SDs, when calculated over the same models.",
+    "rounding_slack": 0.0050001,
+    "interpretation_limit": "Arithmetic check of aggregate table and SVG; original model-level JSONs and covariance are absent. Pooled-SD agreement is approximate, not proof of the original plotting code."
+  },
+  "binding_groups": {
+    "selected_to_remaining_mean_ratio": 2.7369281045751634,
+    "grouping_note": "Groups reproduce the source TSV partition. The remaining group is not labelled all spacer positions: K47 is motif position 8.",
+    "interpretation_limit": "Group arithmetic only; binding \u0394\u0394G is not folding stability or an experimentally measured affinity."
+  }
+}

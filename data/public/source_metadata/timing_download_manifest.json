@@ -1,0 +1,20 @@
+[
+  {
+    "file": "GSE130372_BALLanBlood_Alldata.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE130nnn/GSE130372/suppl/GSE130372_BALLanBlood_Alldata.txt.gz",
+    "bytes": 38059882,
+    "sha256": "1d6d2c3d4f9b18be3cb90e5c05becf69e49608bab391103648c7799e9f2d13f6"
+  },
+  {
+    "file": "GSM3736943_meta.soft",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3736943&targ=self&form=text&view=quick",
+    "bytes": 4738,
+    "sha256": "509897423453cf22df4cb71795e97a10f11991964e5c5d76f90d749167e669fe"
+  },
+  {
+    "file": "GSM3737008_meta.soft",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3737008&targ=self&form=text&view=quick",
+    "bytes": 2674,
+    "sha256": "79870f1ec0841f0bba1a8916eaa0aaf4605fad5419bc56859c4d842ac22ae7e1"
+  }
+]

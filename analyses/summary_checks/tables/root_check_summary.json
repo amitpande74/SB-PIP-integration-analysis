@@ -1,0 +1,8 @@
+{
+  "plddt_all_genotype_mean": 90.74296875,
+  "plddt_mutant_mean": 90.83125,
+  "foldx_q40_v43_y46_mean": 2.2333333333333334,
+  "foldx_remaining_mean": 0.8160000000000001,
+  "fisher_two_sided_p": 1.4987788174237965e-85,
+  "status": "Supplied summary calculations only; raw-source provenance not established"
+}

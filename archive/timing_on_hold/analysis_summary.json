@@ -1,0 +1,189 @@
+{
+  "scope": "newer_recovered_hg38_SB100X_Tcell_cohort_not_original_Figure1B_or_mutant_comparison",
+  "input_sites": "/workspace/scratch/b480ce8fd557/tmp/sb_pip_review/completion/recovered/SB100X_sequence_preference_pilot_results/SB100X_sequence_preference_pilot/input_records_qc.tsv",
+  "input_sites_sha256": "40840ff7de185ed3c80698e37a3c7b9e2ae6bf78194bb391a79cc65442b6d550",
+  "input_timing": "/workspace/scratch/b480ce8fd557/tmp/sb_pip_review/completion/public_timing/GSE130372_Tlymph_GM06990_50kb.tsv",
+  "input_timing_sha256": "eb087b46c593ca1901361fba5ca44c05c1e39a614b629b131bae7577e14b8fb6",
+  "raw_timing_bins": 55940,
+  "common_finite_timing_bins": 55940,
+  "timing_width_counts": {
+    "50000": 55938,
+    "36622": 1,
+    "45973": 1
+  },
+  "all_timing_starts_on_50kb_grid": true,
+  "timing_start_zero_present": true,
+  "coordinate_convention": "zero_based_half_open_inferred_from_start_zero_and_50kb_grid;source_metadata_does_not_explicitly_state_indexing;whole_2bp_target_required;plus_minus_1bp_boundary_sensitivity_reported",
+  "assembly_evidence": "GSM3737008_meta.soft states processed shared matrix is 50kb HG38; GSE130372_series.soft states matrix integrates GSE130372 and GSE130373. Original Tlymph array coordinates are not used.",
+  "score_direction": "larger_early_over_late_log2_derived_normalized_smoothed_score_means_earlier_replication;not_a_time_in_hours",
+  "control_design": "one_existing_chromosome_matched_random_TA_draw;not_GC_chromatin_or_mappability_matched",
+  "chromosome_standardization": "random_within_chromosome_means_or_quintile_fractions_weighted_by_covered_observed_chromosome_fractions",
+  "quintiles": "per_track_equal_bin_quantile_thresholds_of_shared_finite_covered_genomic_universe_for_each_scope;Q1_late_Q5_early;ties_assigned_to_higher_quintile",
+  "cross_class_shared_target_coordinates": 8,
+  "shared_target_policy": "retained_in_primary_analysis;genomic_random_targets_are_not_verified_negatives",
+  "bootstrap": {
+    "draws": 3000,
+    "seed": 20261209,
+    "block_bp": 5000000,
+    "method": "resample_shared_genomic_blocks_with_replacement_within_chromosome_for_both_classes_and_all_tracks;fixed_observed_chromosome_weights;percentile_CI;discard_replicates_missing_a_class_in_any_chromosome",
+    "interpretation": "within_dataset_spatial_resampling_not_biological_or_cross_cohort_replication"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "coverage": [
+    {
+      "scope": "autosomes",
+      "class": "observed",
+      "input_sites": 35280,
+      "covered_sites": 32904,
+      "excluded_sites": 2376,
+      "covered_fraction": 0.9326530612244898,
+      "common_timing_bins": 52979
+    },
+    {
+      "scope": "autosomes",
+      "class": "random",
+      "input_sites": 35280,
+      "covered_sites": 34095,
+      "excluded_sites": 1185,
+      "covered_fraction": 0.9664115646258503,
+      "common_timing_bins": 52979
+    },
+    {
+      "scope": "sex_inclusive",
+      "class": "observed",
+      "input_sites": 36880,
+      "covered_sites": 34279,
+      "excluded_sites": 2601,
+      "covered_fraction": 0.9294739696312364,
+      "common_timing_bins": 55940
+    },
+    {
+      "scope": "sex_inclusive",
+      "class": "random",
+      "input_sites": 36880,
+      "covered_sites": 35410,
+      "excluded_sites": 1470,
+      "covered_fraction": 0.9601409978308026,
+      "common_timing_bins": 55940
+    }
+  ],
+  "effects": [
+    {
+      "scope": "autosomes",
+      "track": "Tlymph",
+      "n_observed": 32904,
+      "n_random": 34095,
+      "observed_mean": 0.49405042742472044,
+      "random_mean_raw": -0.5513308359268221,
+      "random_mean_chromosome_standardized": -0.5509756835456893,
+      "raw_mean_difference": 1.0453812633515425,
+      "chromosome_standardized_mean_difference": 1.0450261109704098,
+      "block_bootstrap_CI95_low": 0.9551388466294263,
+      "block_bootstrap_CI95_high": 1.0892372080509918,
+      "bootstrap_draws": 3000,
+      "valid_bootstrap_draws": 3000,
+      "inference": "spatial_block_resampling_within_one_cohort_and_one_random_draw"
+    },
+    {
+      "scope": "autosomes",
+      "track": "GM06990_source_column_42",
+      "n_observed": 32904,
+      "n_random": 34095,
+      "observed_mean": 0.3872557058572514,
+      "random_mean_raw": -0.5344338139377328,
+      "random_mean_chromosome_standardized": -0.5349007514062046,
+      "raw_mean_difference": 0.9216895197949841,
+      "chromosome_standardized_mean_difference": 0.922156457263456,
+      "block_bootstrap_CI95_low": 0.8429102697165052,
+      "block_bootstrap_CI95_high": 0.963886896904509,
+      "bootstrap_draws": 3000,
+      "valid_bootstrap_draws": 3000,
+      "inference": "spatial_block_resampling_within_one_cohort_and_one_random_draw"
+    },
+    {
+      "scope": "autosomes",
+      "track": "GM06990_source_column_43",
+      "n_observed": 32904,
+      "n_random": 34095,
+      "observed_mean": 0.4607716304320448,
+      "random_mean_raw": -0.5303874072427043,
+      "random_mean_chromosome_standardized": -0.5301860783403696,
+      "raw_mean_difference": 0.991159037674749,
+      "chromosome_standardized_mean_difference": 0.9909577087724144,
+      "block_bootstrap_CI95_low": 0.9024622790749691,
+      "block_bootstrap_CI95_high": 1.03854974748102,
+      "bootstrap_draws": 3000,
+      "valid_bootstrap_draws": 3000,
+      "inference": "spatial_block_resampling_within_one_cohort_and_one_random_draw"
+    },
+    {
+      "scope": "sex_inclusive",
+      "track": "Tlymph",
+      "n_observed": 34279,
+      "n_random": 35410,
+      "observed_mean": 0.40900964647889376,
+      "random_mean_raw": -0.6139365095307541,
+      "random_mean_chromosome_standardized": -0.6184680940066638,
+      "raw_mean_difference": 1.0229461560096478,
+      "chromosome_standardized_mean_difference": 1.0274777404855575,
+      "block_bootstrap_CI95_low": 0.9412874912669101,
+      "block_bootstrap_CI95_high": 1.0719895218024669,
+      "bootstrap_draws": 3000,
+      "valid_bootstrap_draws": 2969,
+      "inference": "spatial_block_resampling_within_one_cohort_and_one_random_draw"
+    },
+    {
+      "scope": "sex_inclusive",
+      "track": "GM06990_source_column_42",
+      "n_observed": 34279,
+      "n_random": 35410,
+      "observed_mean": 0.27051503427626244,
+      "random_mean_raw": -0.6225222769493647,
+      "random_mean_chromosome_standardized": -0.626309692378545,
+      "raw_mean_difference": 0.8930373112256271,
+      "chromosome_standardized_mean_difference": 0.8968247266548074,
+      "block_bootstrap_CI95_low": 0.8173992770006098,
+      "block_bootstrap_CI95_high": 0.9382215543754999,
+      "bootstrap_draws": 3000,
+      "valid_bootstrap_draws": 2969,
+      "inference": "spatial_block_resampling_within_one_cohort_and_one_random_draw"
+    },
+    {
+      "scope": "sex_inclusive",
+      "track": "GM06990_source_column_43",
+      "n_observed": 34279,
+      "n_random": 35410,
+      "observed_mean": 0.3369570103662008,
+      "random_mean_raw": -0.6206220862541372,
+      "random_mean_chromosome_standardized": -0.6303064595550422,
+      "raw_mean_difference": 0.9575790966203379,
+      "chromosome_standardized_mean_difference": 0.967263469921243,
+      "block_bootstrap_CI95_low": 0.8749231926289691,
+      "block_bootstrap_CI95_high": 1.015907541739472,
+      "bootstrap_draws": 3000,
+      "valid_bootstrap_draws": 2969,
+      "inference": "spatial_block_resampling_within_one_cohort_and_one_random_draw"
+    }
+  ],
+  "limitations": [
+    "original_Figure1B_cohort_not_reanalysed",
+    "no_mutant_comparison",
+    "coverage_differs_between_observed_and_random",
+    "eligible_TA_universe_and_control_generation_not_independently_rebuilt",
+    "Tlymph_and_duplicate_GM_columns_are_source_labels_not_new_replicates",
+    "spatial_bootstrap_does_not_remove_sequence_or_capture_confounding",
+    "genome_and_cell_metadata_from_prior_workflow"
+  ],
+  "manuscript_use_status": "on_hold_pending_full_WT_to_GSH_subset_provenance_reconciliation",
+  "new_GSH_subset_evidence": {
+    "uploaded_WT_GSH_unique_loci": 436,
+    "exact_matches_to_analysed_WT": 119,
+    "absent_from_analysed_WT": 317,
+    "analysed_WT_matches_two_saved_original_BEDs": true
+  }
+}

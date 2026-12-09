@@ -1,0 +1,2 @@
+observed_with_palindrome	observed_without_palindrome	control_with_palindrome	control_without_palindrome	fold_enrichment	odds_ratio	fisher_two_sided_p	status
+600	400	180	820	3.3333333333333335	6.833333333333333	1.4987788174237965e-85	Arithmetic reproduction of manuscript-stated counts; does not validate controls or data-selected distance window

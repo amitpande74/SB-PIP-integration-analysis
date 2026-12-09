@@ -1,0 +1,29 @@
+{
+  "file": "SB100.final_TA_2bp.nuclear(1).bed",
+  "sha256": "afdefae76802b9fab600f99e92fbef11e5781ab2cc20fed83515078f3daa9df1",
+  "rows": 36880,
+  "bad_rows": 0,
+  "width_counts": {
+    "2": 36880
+  },
+  "duplicate_rows": 0,
+  "distinct_intervals": 36880,
+  "n_chromosomes": 24,
+  "noncanonical": [],
+  "chrM": 0,
+  "coordinate_out_of_bounds_vs_user_supplied_hg38_sizes": 0,
+  "window_out_of_bounds_vs_user_supplied_hg38_sizes": 0,
+  "window_length": 143,
+  "window_offsets": {
+    "upstream_of_interval": 70,
+    "interval_width": 2,
+    "downstream_of_interval": 71
+  },
+  "overlap_groups": 36675,
+  "groups_of_overlapping_windows": 180,
+  "sites_in_overlapping_window_groups": 385,
+  "max_overlap_group_size": 11,
+  "reference_TA_validation": "not performed: matching hg38 FASTA is not present",
+  "MAPQ_or_support_available": false,
+  "metadata_assignment_source": "Earlier user workflow: SB100X, T cells, hg38; not encoded in BED3 itself"
+}

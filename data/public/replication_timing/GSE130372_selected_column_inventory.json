@@ -1,0 +1,68 @@
+{
+  "selected_columns_1based": [
+    {
+      "index": 1,
+      "source_label": "Chrom",
+      "extracted_label": "Chrom"
+    },
+    {
+      "index": 2,
+      "source_label": "Start",
+      "extracted_label": "Start"
+    },
+    {
+      "index": 3,
+      "source_label": "End",
+      "extracted_label": "End"
+    },
+    {
+      "index": 42,
+      "source_label": "GM06990",
+      "extracted_label": "GM06990_source_column_42"
+    },
+    {
+      "index": 43,
+      "source_label": "GM06990",
+      "extracted_label": "GM06990_source_column_43"
+    },
+    {
+      "index": 88,
+      "source_label": "Tlymph",
+      "extracted_label": "Tlymph"
+    }
+  ],
+  "rows": 55940,
+  "chromosome_counts": {
+    "chr1": 4394,
+    "chr10": 2594,
+    "chr11": 2610,
+    "chr12": 2613,
+    "chr13": 1917,
+    "chr14": 1744,
+    "chr15": 1560,
+    "chr16": 1496,
+    "chr17": 1550,
+    "chr18": 1491,
+    "chr19": 1109,
+    "chr2": 4687,
+    "chr20": 1227,
+    "chr21": 683,
+    "chr22": 685,
+    "chr3": 3908,
+    "chr4": 3748,
+    "chr5": 3507,
+    "chr6": 3367,
+    "chr7": 3058,
+    "chr8": 2827,
+    "chr9": 2204,
+    "chrX": 2891,
+    "chrY": 70
+  },
+  "window_lengths": {
+    "50000": 55938,
+    "36622": 1,
+    "45973": 1
+  },
+  "missing": {},
+  "build_evidence": "GEO GSM3737008 says processed file is 50kb HG38; same integrated matrix shared by GSE130372/373. Original Tlymph array sample GSM931329 is hg18, so use the integrated hg38 matrix as its reanalysis, not original hg18 coordinates."
+}

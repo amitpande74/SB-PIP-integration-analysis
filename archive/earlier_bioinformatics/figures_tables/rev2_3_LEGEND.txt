@@ -1,0 +1,31 @@
+Supplementary Figure SX. Microsatellite and perfect-palindrome overlap
+describe largely distinct integration populations.
+
+For each variant in the panel (SB100X wild type and seven PIP-box
+alanine-scan mutants), integration sites were intersected against
+genome-wide microsatellite and perfect-palindrome annotations using
+the same ±50 bp analysis window as elsewhere in the manuscript.
+The bars show three mutually exclusive categories as a percentage of
+all integrations: "Microsatellite only" (overlaps the microsatellite
+annotation but not the perfect-palindrome annotation), "Perfect
+palindrome only" (overlaps perfect palindrome but not microsatellite),
+and "Both" (overlaps both annotations within the same window).
+
+Pooled across the panel (n = 126,846 integrations):
+  microsatellite overlap:                     627 (0.49%)
+  perfect palindrome overlap:                 10,051 (7.92%)
+  overlap BOTH annotations:                   55
+  fraction of perfect-palindrome that also overlaps MS:
+                                              0.55%
+
+The negligible "Both" bar across all variants (<0.05% pooled) indicates
+that microsatellite-overlapping and perfect-palindrome-overlapping
+integrations are essentially non-overlapping populations at the
+integration-site resolution used here. Combined with the manuscript's
+existing palindrome enrichment analysis (60%
+palindromic flanking vs 18% random control,
+3.33-fold enrichment, p = 1.5x10^-85; Figure 4F,
+Methods), and the separately significant enrichments for perfect
+(p < 0.001) and imperfect (p < 0.0001) palindromes, these data support
+the conclusion that the microsatellite signal and the palindrome signal
+described in Figure 1 represent largely independent integration biases.

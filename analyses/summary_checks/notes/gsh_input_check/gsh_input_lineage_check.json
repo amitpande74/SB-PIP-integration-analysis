@@ -1,0 +1,43 @@
+{
+  "recovered_WT_unique_loci": 36880,
+  "subsets": {
+    "sb100.in_GSH.bed": {
+      "sha256": "8096d7854e9ea407baa0403cca19ced4005d0093af6e8cb602a32aec350e65a1",
+      "rows": 436,
+      "unique_loci": 436,
+      "duplicate_rows": 0,
+      "interval_length_counts": {
+        "2": 436
+      },
+      "invalid_intervals": 0
+    },
+    "SBinno.in_GSH.bed": {
+      "sha256": "0b090f7dc0270fce706bddd727a414a8d7ba228a16a955613f2b6cae097aa44b",
+      "rows": 1310,
+      "unique_loci": 1310,
+      "duplicate_rows": 0,
+      "interval_length_counts": {
+        "2": 1310
+      },
+      "invalid_intervals": 0
+    }
+  },
+  "WT_file_relationship": {
+    "exact_matches": 119,
+    "absent_from_recovered_WT": 317,
+    "global_coordinate_shift_matches": {
+      "-5": 0,
+      "-4": 3,
+      "-3": 0,
+      "-2": 0,
+      "-1": 0,
+      "0": 119,
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "conclusion": "not_an_exact_subset; cause_unresolved; do_not_merge_versions"
+  }
+}

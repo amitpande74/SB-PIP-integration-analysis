@@ -1,0 +1,67 @@
+[
+  {
+    "file": "hg19_chr22_MR.tsv",
+    "url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr22_MR.tsv",
+    "bytes": 3182995,
+    "content_type": "text/plain;charset=UTF-8",
+    "disposition": "attachment; filename=\"chr22_MR.tsv\"",
+    "sha256": "1a9f21109b4bfe9e40402c22520b39a25c99c8063177cc3d8231b5695cbf7cd8",
+    "head": [
+      "Sequence_name\tSource\tType\tStart\tStop\tLength\tScore\tStrand\tRepeat\tSpacer\tPermutations\tSubset\tComposition\tSequence",
+      "chr22\tABCC\tMirror_Repeat\t16052168\t16052198\t31\tNA\t+\t15\t1\t1\t1\t12A/3C/0G/0T\taaacaaacaaacaaacaaacaaacaaacaaa",
+      "chr22\tABCC\tMirror_Repeat\t16052171\t16052199\t29\tNA\t+\t14\t1\t1\t1\t10A/4C/0G/0T\tcaaacaaacaaacaaacaaacaaacaaac"
+    ]
+  },
+  {
+    "file": "hg19_chr22_Z.tsv",
+    "url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr22_Z.tsv",
+    "bytes": 613833,
+    "content_type": "text/plain;charset=UTF-8",
+    "disposition": "attachment; filename=\"chr22_Z.tsv\"",
+    "sha256": "60a87c5bfb46208a7ddd92d47019873ad125e180d9f6e1a08fbf3fda05079881",
+    "head": [
+      "Sequence_name\tSource\tType\tStart\tStop\tLength\tScore\tStrand\tRepeat\tSpacer\tKVScore\tSubset\tComposition\tSequence",
+      "chr22\tABCC\tZ_DNA_Motif\t16078617\t16078651\t35\tNA\t+\t35\tNA\t51\t1\t0A/0C/17G/17T\ttgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgt",
+      "chr22\tABCC\tZ_DNA_Motif\t16078675\t16078686\t12\tNA\t+\t12\tNA\t16\t0\t0A/0C/5G/6T\ttgtgtgtgtgtg"
+    ]
+  },
+  {
+    "file": "hg38_chr22_MR.tsv",
+    "url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr22_MR.tsv",
+    "bytes": 3434650,
+    "content_type": "text/plain;charset=UTF-8",
+    "disposition": "attachment; filename=\"chr22_MR.tsv\"",
+    "sha256": "d4d7e6b1ce03b649520f9d77a72c585ca632297740d4d8dddceb3cc1f180db3c",
+    "head": [
+      "Sequence_name\tSource\tType\tStart\tStop\tLength\tScore\tStrand\tRepeat\tSpacer\tPermutations\tSubset\tComposition\tSequence",
+      "chr22\tABCC\tMirror_Repeat\t10510920\t10510944\t25\tNA\t+\t10\t5\t1\t1\t9A/0C/1G/0T\taaaaaagaaactgtaaaagaaaaaa",
+      "chr22\tABCC\tMirror_Repeat\t10515041\t10515077\t37\tNA\t+\t18\t1\t1\t1\t14A/0C/4G/0T\taagaaagaaagaaagaaagaaagaaagaaagaaagaa"
+    ]
+  },
+  {
+    "file": "hg38_chr22_Z.tsv",
+    "url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr22_Z.tsv",
+    "bytes": 636381,
+    "content_type": "text/plain;charset=UTF-8",
+    "disposition": "attachment; filename=\"chr22_Z.tsv\"",
+    "sha256": "d2cbbdd4f4afd58ffa8b12626eef4f606e251ad88b2124304a34097dcef647f0",
+    "head": [
+      "Sequence_name\tSource\tType\tStart\tStop\tLength\tScore\tStrand\tRepeat\tSpacer\tKVScore\tSubset\tComposition\tSequence",
+      "chr22\tABCC\tZ_DNA_Motif\t10516103\t10516115\t13\tNA\t+\t13\tNA\t18\t0\t0A/0C/6G/6T\ttgtgtgtgtgtgt",
+      "chr22\tABCC\tZ_DNA_Motif\t10520505\t10520515\t11\tNA\t+\t11\tNA\t26\t0\t2A/2C/3G/3T\ttgtgtgcacac"
+    ]
+  },
+  {
+    "file": "hg19_chr22_Z.gff",
+    "url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/gff/chr22_Z.gff",
+    "bytes": 1087293,
+    "content_type": "text/plain;charset=UTF-8",
+    "disposition": "attachment; filename=\"chr22_Z.gff\"",
+    "sha256": "a905723bde5222f5853fcf3429dcb4a83e8215065dbe6c7855cacfcd1f23e5b9",
+    "head": [
+      "##gff-version 3",
+      "chr22\tABCC\tZ_DNA_Motif\t16078617\t16078651\t.\t+\t.\tID=chr22_16078617_16078651_ZDNA;length=35;score=51;composition=0A/0C/17G/17T;sequence=tgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgt;subset=1",
+      "chr22\tABCC\tZ_DNA_Motif\t16078675\t16078686\t.\t+\t.\tID=chr22_16078675_16078686_ZDNA;length=12;score=16;composition=0A/0C/5G/6T;sequence=tgtgtgtgtgtg;subset=0"
+    ]
+  }
+]

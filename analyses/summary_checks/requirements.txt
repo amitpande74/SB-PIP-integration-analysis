@@ -1,0 +1,6 @@
+# Direct dependencies for the archived numerical-check scripts.
+# This is not a frozen reproduction environment.
+numpy
+pandas
+scipy>=1.10
+matplotlib

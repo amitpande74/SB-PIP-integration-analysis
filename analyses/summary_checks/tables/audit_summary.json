@@ -1,0 +1,23 @@
+{
+  "alignment_file": "tc1_pipbox_alignment.fasta",
+  "alignment_sha256": "d5443fc3319087230c49e09cf0f988c04d006ea6e705c9f1ca99c2b67f9750ae",
+  "prior_table_file": "tc1_pipbox_conservation.tsv",
+  "prior_table_sha256": "191bef170b8ff3905b90a443e15236a6c59f272674414a40961b9a5fdc6ff3f8",
+  "sequence_order": [
+    "Himar1",
+    "Frog_Prince",
+    "SB100X",
+    "Tc3_Cele",
+    "Minos",
+    "Mos1",
+    "Quetzal"
+  ],
+  "n_sequences": 7,
+  "aligned_length": 355,
+  "sb100x_ungapped_length": 110,
+  "sb100x_40_47": "QTIVRKYK",
+  "all_prior_column_strings_match": true,
+  "source_accessions_present": false,
+  "provenance_assessment": "Headers contain names only; stated UniProt identifiers are absent. No full-length source FASTA, accession-version manifest, or alignment command/log was provided in the audited files.",
+  "biological_interpretation": "Descriptive counts are reproducible; biological identity, positional homology, phylogenetic breadth, and PCNA-binding mechanism are not validated by this audit."
+}

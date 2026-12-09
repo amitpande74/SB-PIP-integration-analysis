@@ -1,0 +1,702 @@
+[
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr1_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr1_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr1_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr2_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr2_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr2_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr3_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr3_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr3_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr4_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr4_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr4_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr5_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr5_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr5_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr6_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr6_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr6_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr7_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr7_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr7_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr8_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr8_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr8_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr9_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr9_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr9_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr10_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr10_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr10_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr11_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr11_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr11_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr12_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr12_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr12_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr13_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr13_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr13_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr14_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr14_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr14_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr15_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr15_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr15_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr16_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr16_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr16_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr17_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr17_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr17_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr18_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr18_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr18_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr19_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr19_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr19_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr20_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr20_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr20_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr21_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr21_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr21_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chr22_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chr22_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chr22_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chrMT_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chrMT_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chrMT_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chrX_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chrX_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chrX_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "mirror_repeats",
+    "file": "chrY_MR.tsv",
+    "resource": "/bioinfo/human_hg19/mirror_repeats/tsv/chrY_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/mirror_repeats/tsv/chrY_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr1_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr1_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr1_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr2_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr2_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr2_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr3_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr3_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr3_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr4_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr4_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr4_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr5_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr5_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr5_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr6_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr6_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr6_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr7_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr7_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr7_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr8_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr8_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr8_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr9_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr9_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr9_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr10_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr10_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr10_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr11_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr11_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr11_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr12_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr12_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr12_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr13_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr13_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr13_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr14_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr14_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr14_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr15_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr15_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr15_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr16_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr16_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr16_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr17_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr17_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr17_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr18_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr18_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr18_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr19_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr19_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr19_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr20_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr20_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr20_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr21_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr21_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr21_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chr22_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chr22_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chr22_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chrMT_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chrMT_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chrMT_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chrX_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chrX_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chrX_MR.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "mirror_repeats",
+    "file": "chrY_MR.tsv",
+    "resource": "/bioinfo/human_hg38/mirror_repeats/tsv/chrY_MR.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/mirror_repeats/tsv/chrY_MR.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr1_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr1_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr1_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr2_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr2_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr2_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr3_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr3_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr3_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr4_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr4_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr4_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr5_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr5_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr5_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr6_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr6_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr6_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr7_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr7_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr7_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr8_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr8_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr8_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr9_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr9_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr9_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr10_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr10_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr10_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr11_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr11_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr11_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr12_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr12_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr12_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr13_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr13_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr13_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr14_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr14_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr14_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr15_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr15_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr15_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr16_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr16_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr16_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr17_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr17_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr17_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr18_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr18_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr18_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr19_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr19_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr19_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr20_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr20_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr20_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr21_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr21_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr21_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chr22_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chr22_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chr22_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chrMT_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chrMT_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chrMT_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chrX_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chrX_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chrX_Z.tsv"
+  },
+  {
+    "build": "hg19",
+    "feature": "z-dna_motifs",
+    "file": "chrY_Z.tsv",
+    "resource": "/bioinfo/human_hg19/z-dna_motifs/tsv/chrY_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg19/z-dna_motifs/tsv/chrY_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr1_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr1_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr1_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr2_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr2_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr2_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr3_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr3_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr3_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr4_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr4_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr4_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr5_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr5_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr5_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr6_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr6_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr6_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr7_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr7_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr7_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr8_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr8_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr8_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr9_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr9_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr9_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr10_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr10_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr10_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr11_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr11_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr11_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr12_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr12_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr12_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr13_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr13_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr13_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr14_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr14_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr14_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr15_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr15_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr15_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr16_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr16_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr16_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr17_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr17_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr17_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr18_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr18_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr18_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr19_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr19_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr19_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr20_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr20_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr20_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr21_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr21_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr21_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chr22_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chr22_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chr22_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chrMT_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chrMT_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chrMT_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chrX_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chrX_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chrX_Z.tsv"
+  },
+  {
+    "build": "hg38",
+    "feature": "z-dna_motifs",
+    "file": "chrY_Z.tsv",
+    "resource": "/bioinfo/human_hg38/z-dna_motifs/tsv/chrY_Z.tsv",
+    "download_url": "https://nonb-abcc.ncifcrf.gov/apps/ftp/download/?resource=/bioinfo/human_hg38/z-dna_motifs/tsv/chrY_Z.tsv"
+  }
+]

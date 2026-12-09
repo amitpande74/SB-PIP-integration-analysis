@@ -1,0 +1,9 @@
+pipbox_position	sb100x_residue	sb100x_aa	is_canonical_pip	expected_aa	n_sequences	shannon_entropy	most_freq_aa	pct_most_freq	pct_sb_aa	pct_canonical_aa	column_string
+1	40	Q	True	Q	7	2.522	T	28.571	14.286	14.286	KNQRT-T
+2	41	T	False	T	7	2.236	E	28.571	14.286	0.000	EDTEN-N
+3	42	I	False	I	7	2.522	I	28.571	28.571	0.000	AFIYI-L
+4	43	V	True	V	7	2.236	I	28.571	14.286	14.286	I-VLP-I
+5	44	R	False	R	7	2.522	-	28.571	14.286	0.000	E-RKP-I
+6	45	K	False	K	7	1.842	K	42.857	42.857	0.000	K-KDK-N
+7	46	Y	True	Y	7	2.236	-	28.571	28.571	28.571	C-YPE-Y
+8	47	K	False	K	7	2.522	-	28.571	14.286	0.000	A-KVT-L

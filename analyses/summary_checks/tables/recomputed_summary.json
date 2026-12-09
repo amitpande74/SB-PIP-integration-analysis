@@ -1,0 +1,32 @@
+{
+  "n_total": 126846,
+  "n_MS": 627,
+  "n_PerfectPal": 10051,
+  "n_MS_and_PP": 55,
+  "n_MS_only": 572,
+  "n_PP_only": 9996,
+  "n_MS_composition": 631,
+  "n_class_assignments": 634,
+  "MS_pct_overlap": 0.494300175015373,
+  "MS_pct_composition": 0.4974536051590117,
+  "PerfectPal_pct": 7.923781593428251,
+  "both_pct_all": 0.043359664475032714,
+  "both_pct_perfect_pal": 0.5472092329121481,
+  "both_pct_MS": 8.771929824561404,
+  "expected_both_simple_pooled_independence": 49.68211059079514,
+  "expected_both_sum_variant_specific_independence": 54.76363708686458,
+  "class_counts": {
+    "AT_rich_other": 5,
+    "GC_rich": 0,
+    "Mixed": 565,
+    "TA_pure": 64
+  },
+  "missing_inputs": [
+    "Per-site integration BED files",
+    "Per-site MS/palindrome/low-complexity memberships",
+    "Genome-wide eligible TA site denominator",
+    "Original raw FoldX outputs",
+    "Local and global RMSD values"
+  ],
+  "method_limit": "Aggregate-table reanalysis only; not a new genomic overlap, TA-normalised enrichment, or biological replicate analysis"
+}
