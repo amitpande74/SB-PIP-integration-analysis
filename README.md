@@ -1,15 +1,45 @@
 # Sleeping Beauty PIP integration analysis
 
-Scripts, data, figures and analysis records for studying Sleeping Beauty integration-site preferences and variants in the PIP-like region. This repository brings together the original files and subsequent computational work in one versioned project.
+This repository contains figures, supplementary materials, data and code for the study of Sleeping Beauty integration-site preferences and variants in the PIP-like region.
 
-**Status — 9 December 2026:** a working research archive. Original inputs, supplied summaries, later checks and exploratory analyses are distinguished below. Some source inputs remain missing or require provenance reconciliation; inclusion in the repository does not certify every result for manuscript use. No scientific analysis was rerun to organise this archive.
+## [Main figures](figures)
 
-## Start here
+The numbering below follows the supplied PDFs. Each file retains its original contents. The [file manifest](manifests/file_manifest.tsv) records the source filenames and checksums.
 
-- [Analysis status](docs/ANALYSIS_STATUS.md): what exists, what has been checked and what remains on hold.
-- [Inputs still needed](docs/INPUTS_NEEDED.md): the exact files needed to finish the remaining work, starting with recovery of existing outputs.
-- [Dataset provenance](docs/PROVENANCE.md): genome builds, coordinate conventions and cohort boundaries.
-- [File manifest](manifests/file_manifest.tsv) and [external sources](manifests/external_sources.tsv): file inventory, checksums and source records.
+| File | Contents | Format |
+| --- | --- | --- |
+| [Figure 1](figures/Figure_1.pdf) | Transposon excision, integration and DNA repair assays | PDF |
+| [Figure 2](figures/Figure_2.pdf) | Cell-cycle profiles, transposition and excision | PDF |
+| [Figure 3](figures/Figure_3.pdf) | Transcriptional changes, protein interactions and DNA repair pathways | PDF |
+| [Figure 4](figures/Figure_4.pdf) | Replication forks, insertion-site preferences and motif comparisons | PDF |
+| [Figure 5](figures/Figure_5.pdf) | Sleeping Beauty domains, PCNA association and replication stress | PDF |
+| [Figure 6](figures/Figure_6.pdf) | PIP-like motif substitutions, structural models and integration preferences | PDF |
+| [Figure 7](figures/Figure_7.pdf) | Integration patterns, genomic safe harbours and transposition efficiency | PDF |
+
+In the supplied Figure 6, panel G shows the correlation heatmap and panel H shows structure-recognition capacity. Use the panel labels in the artwork when comparing manuscript versions.
+
+## [Supplementary material](supplementary)
+
+| File | Contents | Format |
+| --- | --- | --- |
+| [Additional File 1](supplementary/Additional_File_1_Table_S1_Key_resources.xlsx) | Table S1. Key resources | XLSX |
+| [Additional File 2](supplementary/Additional_File_2_Palindrome_analysis.pdf) | Palindrome analysis for SB100X and PIP variants | PDF |
+| [Additional File 3](supplementary/Additional_File_3_Table_S2_Transcriptome.xlsx) | Table S2. Transcriptome data and experimental design | XLSX |
+| [Additional File 4](supplementary/Additional_File_4_Supplementary_Figures_S1-S5.pdf) | Supplementary figures (S1–S5 on the cover) | PDF |
+| [Additional File 5](supplementary/Additional_File_5_Table_S3_SILAC_MS.xlsx) | Table S3. SILAC mass spectrometry | XLSX |
+| [Additional File 6](supplementary/Additional_File_6_Table_S4_Microsatellite_PIP.docx) | Table S4. Microsatellite integration and PIP structure–function relationships | DOCX |
+| [Additional File 7](supplementary/Additional_File_7_Table_S5_NonB_DNA.xlsx) | Table S5. Global and local relationships with non-B DNA structures | XLSX |
+
+The cover of Additional File 4 lists S1–S5. The five captions in the supplied PDF are numbered 1, 2, 3, 4 and 6. The PDF retains those labels.
+
+## Analysis guide
+
+The [reconstructed plots](archive/reconstructed_figures) and [earlier bioinformatics figures](archive/earlier_bioinformatics/figures_tables) are separate from the main figures and supplementary files. Some analyses still require source data or clarification of the input datasets. No scientific analyses were rerun to organise these files.
+
+- [Analysis status](docs/ANALYSIS_STATUS.md) lists completed checks and analyses on hold.
+- [Inputs still needed](docs/INPUTS_NEEDED.md) identifies missing files.
+- [Dataset provenance](docs/PROVENANCE.md) describes genome builds, coordinate conventions and cohort boundaries.
+- [External sources](manifests/external_sources.tsv) lists reference datasets.
 
 ## Repository contents
 
@@ -17,7 +47,7 @@ Scripts, data, figures and analysis records for studying Sleeping Beauty integra
 | --- | --- | --- |
 | [data/legacy_hg19](data/legacy_hg19) | Eight original WT/PIP-variant interval BEDs | Preserved input; exact TA-junction semantics still need documentation. |
 | [archive/earlier_bioinformatics/figures_tables](archive/earlier_bioinformatics/figures_tables) | Earlier tables, figures, alignment and associated text | Historical source material; some original interpretations have been qualified by later checks. |
-| [analyses/summary_checks](analyses/summary_checks) | Later checking scripts, supplied source tables/figures, output tables and descriptive figures | Checks of the available summaries; not a complete genomic or structural-model reproduction. |
+| [analyses/summary_checks](analyses/summary_checks) | Checking scripts, source files and output tables | Checks of the available summaries; not a complete genomic or structural-model reproduction. |
 | [data/tcell](data/tcell) and [reports/tcell](reports/tcell) | Available GSH subsets, recovered full-WT candidate and scientific GSH report | Existing single-definition analysis; full-input/subset identity remains unresolved. |
 | [data/public](data/public) | Published insertion sites, timing references, annotation samples and source metadata | Recovered public reference inputs with explicit build/source information. |
 | [archive/tcell_coordinate_preparation](archive/tcell_coordinate_preparation) | Earlier coordinate-preparation files | Preserved working inputs and metadata. |

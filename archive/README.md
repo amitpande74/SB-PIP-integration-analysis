@@ -4,6 +4,7 @@ This directory preserves earlier source material and exploratory work. Files may
 
 | Archive | Contents | Reuse guidance |
 | --- | --- | --- |
+| [reconstructed_figures](reconstructed_figures) | Five summary plots in PNG and SVG formats | Numbers 01–05 refer to the [summary checks](../analyses/summary_checks/Figure_legends_checked.md). See the [main figures](../figures) for the manuscript artwork. |
 | [earlier_bioinformatics/figures_tables](earlier_bioinformatics/figures_tables) | Supplied earlier tables, figures, alignment and associated text | Preserve source values. Consult later summary checks before reusing original labels, error bars or mechanistic interpretations. |
 | [tcell_coordinate_preparation](tcell_coordinate_preparation) | Recovered T-cell coordinate-preparation package | Retain source filenames and cohort/build labels. Its full-WT candidate still needs reconciliation with the provided GSH subset. |
 | [tcell_sequence_pilot](tcell_sequence_pilot) | Recovered exploratory scripts, data, outputs and saved model files | The original sequence FASTAs are missing. Models are archived artefacts, not a substitute for input provenance or a complete training reproduction. |

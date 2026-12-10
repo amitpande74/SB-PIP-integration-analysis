@@ -1,7 +1,10 @@
 # Checks of supplied summaries
 
-This package preserves scripts, original input tables/figures, previously saved
-check results and descriptive figures. No scientific calculation was rerun for
+This package preserves scripts, source tables and plots, and saved check results.
+The five [reconstructed plots](../../archive/reconstructed_figures) have their own
+[numbering and legends](Figure_legends_checked.md). See the [main figures](../../figures)
+and [supplementary files](../../supplementary) for the manuscript material.
+No scientific calculation was rerun for
 the repository consolidation on 9 December 2026.
 
 ## Contents and scope
@@ -9,8 +12,10 @@ the repository consolidation on 9 December 2026.
 - `source_tables/`: supplied interface-energy, confidence, annotation-overlap,
   microsatellite-composition and sequence-alignment summaries.
 - `source_figures/`: historical SVG sources used to recover plotted values.
-- `tables/` and `figures/`: existing check outputs. “Checked” means checked
-  against the supplied summaries, not independently validated from raw models.
+- `tables/` contains saved checks against the supplied summaries. Independent
+  validation requires the raw models.
+- `figures/` is the local output directory for regenerated plots. Running the
+  script leaves the archived copies and manuscript PDFs unchanged.
 - `scripts/`: the code used for those checks. `reproduce_summary_checks.py`
   performs numerical calculations and regenerates results if explicitly run.
 - `notes/gsh_input_check/`: saved file-relationship checks and the GSH subsets.
